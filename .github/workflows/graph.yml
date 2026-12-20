@@ -1,0 +1,34 @@
+name: Contribution graph
+
+on:
+  schedule:
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/graph.py, .github/workflows/graph.yml]
+
+permissions:
+  contents: write
+
+concurrency: graph
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - name: Draw the graph
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/graph.py "$GITHUB_REPOSITORY_OWNER" dist
+      - name: Publish to the output branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan output
+          git rm -rfq --cached .
+          git add -f dist/graph-light.svg dist/graph-dark.svg
+          git commit -qm "Update contribution graph"
+          git push -f origin output
