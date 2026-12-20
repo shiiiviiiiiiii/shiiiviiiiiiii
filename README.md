@@ -1,6 +1,9 @@
-# Hi, I'm Shivam 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+  <img src="assets/header-light.svg" width="100%" alt="Shivam Kumar. I design it, then I build it." />
+</picture>
 
-I design and build things for the web. I'm an Associate Software Engineer at CLOUD41 Technologies in Hyderabad, working on the company website in React and setting up Salesforce. I studied Electronics and Communication at Thapar Institute, where I also ran finance and design for college fests.
+Hi 👋 I'm an Associate Software Engineer at CLOUD41 Technologies in Hyderabad, working on the company website in React and setting up Salesforce. I studied Electronics and Communication at Thapar Institute, where I also ran finance and design for college fests.
 
 **[Portfolio](https://shiiiviiiiiiii.github.io/portfoliomain/)** · **[LinkedIn](https://www.linkedin.com/in/shiviiii/)** · **[Instagram](https://www.instagram.com/shiiviiiiiiiii/)**
 
@@ -32,6 +35,16 @@ I design and build things for the web. I'm an Associate Software Engineer at CLO
 
 ## What I work with
 
-**Code:** JavaScript, React, Python, C/C++, Firebase, MySQL, Git<br>
-**Salesforce:** Apex, SOQL<br>
-**Design:** Figma, posters, video editing
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,py,cpp,firebase,mysql,git,figma&amp;theme=dark" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,py,cpp,firebase,mysql,git,figma&amp;theme=light" alt="JavaScript, TypeScript, React, Next.js, Node.js, Python, C++, Firebase, MySQL, Git, Figma" />
+</picture>
+
+Also Salesforce (Apex and SOQL), posters and video editing.
+
+## My year in commits
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shiiiviiiiiiii/shiiiviiiiiiii/output/dist/graph-dark.svg" />
+  <img src="https://raw.githubusercontent.com/shiiiviiiiiiii/shiiiviiiiiiii/output/dist/graph-light.svg" width="100%" alt="My GitHub contributions over the last year" />
+</picture>
