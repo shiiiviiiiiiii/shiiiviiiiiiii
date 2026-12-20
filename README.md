@@ -3,7 +3,7 @@
   <img src="assets/header-light.svg" width="100%" alt="Shivam Kumar. I design it, then I build it." />
 </picture>
 
-Hi 👋 I'm an Associate Software Engineer at CLOUD41 Technologies in Hyderabad, working on the company website in React and setting up Salesforce. I studied Electronics and Communication at Thapar Institute, where I also ran finance and design for college fests.
+Hi 👋 I'm an Associate Software Engineer at CLOUD41 Technologies in Hyderabad, working in React and setting up Salesforce. I studied Electronics and Communication at Thapar Institute, where I also ran finance and design for college fests.
 
 **[Portfolio](https://shiiiviiiiiiii.github.io/portfoliomain/)** · **[LinkedIn](https://www.linkedin.com/in/shiviiii/)** · **[Instagram](https://www.instagram.com/shiiviiiiiiiii/)**
 
