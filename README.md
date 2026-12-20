@@ -36,8 +36,8 @@ Hi 👋 I'm an Associate Software Engineer at CLOUD41 Technologies in Hyderabad,
 ## What I work with
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,py,cpp,firebase,mysql,git,figma&amp;theme=dark" />
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,py,cpp,firebase,mysql,git,figma&amp;theme=light" alt="JavaScript, TypeScript, React, Next.js, Node.js, Python, C++, Firebase, MySQL, Git, Figma" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Creact%2Cnextjs%2Cnodejs%2Cpy%2Ccpp%2Cfirebase%2Cmysql%2Cgit%2Cfigma&amp;theme=dark" />
+  <img src="https://skillicons.dev/icons?i=js%2Cts%2Creact%2Cnextjs%2Cnodejs%2Cpy%2Ccpp%2Cfirebase%2Cmysql%2Cgit%2Cfigma&amp;theme=light" alt="JavaScript, TypeScript, React, Next.js, Node.js, Python, C++, Firebase, MySQL, Git, Figma" />
 </picture>
 
 Also Salesforce (Apex and SOQL), posters and video editing.
